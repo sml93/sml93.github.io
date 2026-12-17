@@ -34,3 +34,10 @@ a.home-link {
     margin-right: 0.15em;
   }
 }
+
+// Justify paragraphs on the home page
+#home main p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
