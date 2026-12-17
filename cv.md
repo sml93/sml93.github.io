@@ -34,17 +34,22 @@ Diploma in Aerospace Systems & Management**,
 
 ### **Journal Articles** (not limited to)
 
-* Tang, E., Cai, X., Lee, S. M., Foong, S.,
+* Tang E., Cai X., Lee S. M., Foong S.,
+Nonlinear Model Predictive Control of Single-Actuator Monocopters using Hybrid Rotational Dynamics and INDI,
+IEEE Transactions on Robotics (TRO), 2026.
+[doi](https://doi.org/10.1109/TRO.2026.3731495)
+
+* Tang E., Cai X., Lee S. M., Foong S.,
 Smooth and Robust Trajectory Tracking of Single-Actuator Monocopters,
 IEEE Robotics and Automation Letters, 2025.
 [doi](https://doi.org/10.1109/LRA.2025.3616650)
 
-* Lee, S. M., Ng, W. H., Tang, E., Foong, S.,
+* Lee S. M., Ng W. H., Tang E., Foong S.,
 Towards Fluid Force Estimation of a Water-Jetting Aerial Robot,
 Journal of Field Robotics, 2022.
 [doi](https://doi.org/10.1002/rob.22079)
 
-* Lee, S. M., Ng, W. H., et al.,
+* Lee S. M., Ng W. H., et al.,
 Flow-Induced Force Modelling for Fluid-Tethered Multirotors,
 Drones (MDPI), 2022.
 [doi](https://doi.org/10.3390/drones6040088)
@@ -54,6 +59,11 @@ ORCID: https://orcid.org/0000-0002-0289-6694
 
 ### **Conference Papers** (not limited to)
 
+* Graf J., Lee S. M., et al.,
+Towards an EMG-based Teleoperation Interface and Optical Tracking System for Contact-based Cleaning Robots,
+IEEE/ASME AIM 2026, Genoa, Italy.
+[doi](https://doi.org/10.1109/AIM65483.2026.11658031)
+
 * Ng, W. H., Lee, S. M., et al.,
 Design and Control of OWL – Offboard Washbot with Hydro-Powered Locomotion,
 IEEE/ASME AIM 2025, Hangzhou, China.
@@ -62,7 +72,7 @@ IEEE/ASME AIM 2025, Hangzhou, China.
 * Lee, S. M., Chien, J. L., et al.,
 Rapid Resistography with Passive Overhead-Perching UAVs,
 IEEE ICRA 2024.
-[doi] (https://doi.org/10.1109/ICRA57147.2024.10611159)
+[doi](https://doi.org/10.1109/ICRA57147.2024.10611159)
 
 * Lee, S. M., Chien, J. L., et al.,
 Hybrid Kinematics Modelling for Aerial Robots with Fluid Ejection,
