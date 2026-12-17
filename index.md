@@ -4,8 +4,11 @@ title: Home
 ---
 
 # About
+I am Dr. Shawndy Michael Lee, a **Faculty Early Career Award (FECA) Fellow** with the Engineering Product Development (EPD) pillar at the Singapore University of Technology and Design (SUTD). My teaching area includes innovation and design thinking, as well as systems and control strategies for engineering applications. As a FECA Fellow, my research focuses on aerial technologies for the ultra-low-altitude economy. I also pursue my personal research interest in nature-inspired robotics through **FAUNA** (Friction-Actuated Units for Navigation and Assessment).
 
-I am Dr. Shawndy Michael Lee, a robotics research fellow at SUTD, working at the intersection of aerial robotics, surface robotics, and intelligent mechanical systems for real-world infrastructure inspection and maintenance. I received my Ph.D. from the Singapore University of Technology and Design (SUTD), following a B.Eng. (Hons) in Aerospace Systems from the Singapore Institute of Technology.
+I concurrently serve as the **Assistant Director (Academic) of Innovation Postgrad (InnovationPG)**, under the Office of the Provost. In this capacity, I am part of the team responsible for overseeing the academic rigour and strategic direction of the postgraduate curriculum. I also lead the development and continued growth of the Innovation Guild Mentor (IGM) initiative, which brings together a dedicated group of industry experts to guide and mentor students across the InnovationPG programmes.
+
+Prior to my FECA appointment, I was a robotics research fellow at SUTD, working at the intersection of aerial robotics, surface robotics, and intelligent mechanical systems for real-world infrastructure inspection and maintenance. I received my Ph.D. from the Singapore University of Technology and Design (SUTD), following a B.Eng. (Hons) in Aerospace Systems from the Singapore Institute of Technology.
 
 My research focuses on hybrid robotic systems operating in complex, constrained environments, particularly ultra-low-altitude and surface-coupled domains where conventional aerial or ground robots alone are insufficient. My work spans robot dynamics and control, fluid–structure interaction, perception-driven autonomy, and system-level mechatronic design, with an emphasis on translating theory into deployable platforms.
 
