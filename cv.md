@@ -15,7 +15,7 @@ Ph.D. in Engineering Product Development**,
 * GPA: **4.93 / 5.0**
 * President Graduate Fellowship (Tier-1) Scholar
 * Singapore Good Design Award 2022 – BLASTER (Product Category)
-* Media features: CNA Pushing Technological Frontiers, NRP RoboNexus Launch
+* Media features: CNA Pushing Technological Frontiers, NRP RoboNexus Launch ([see all](/media))
 
 **Singapore Institute of Technology – University of Glasgow
 B.Eng. (Hons) in Aerospace Systems**,

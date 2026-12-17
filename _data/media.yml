@@ -1,0 +1,29 @@
+# Media features shown on the Media page (/media).
+# Add a new entry at the top of the list. Only "title" is required.
+#   title:   headline or name of the feature
+#   outlet:  publication, broadcaster or organisation
+#   date:    when it ran, e.g. "2023" or "Mar 2023"
+#   type:    e.g. TV, Article, Award, Event
+#   url:     link to the feature (leave blank if none)
+#   summary: one line on what it covered
+
+- title: "Pushing Technological Frontiers"
+  outlet: "CNA"
+  date: ""
+  type: "TV"
+  url: ""
+  summary: "Feature on aerial robotics research at SUTD."
+
+- title: "BLASTER: Better Localized Autonomous Scouring and Tethered Ejecting Rotorcraft"
+  outlet: "Singapore Good Design Award (SG Mark)"
+  date: "2022"
+  type: "Award"
+  url: "https://sgmark.org/?p=4374"
+  summary: "Product category award for the BLASTER tethered water-jetting aerial robot."
+
+- title: "RoboNexus launch"
+  outlet: "National Robotics Programme (NRP)"
+  date: ""
+  type: "Event"
+  url: "https://www.a-star.edu.sg/news/press-releases/robonexus-singapore-robotics-startups-launch"
+  summary: "Featured at the launch of NRP's RoboNexus initiative for Singapore robotics startups."
