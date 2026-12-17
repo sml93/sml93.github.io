@@ -1,0 +1,57 @@
+# Media features shown on the Media page (/media).
+# Add a new entry at the top of the list. Only "title" is required.
+#   title:   headline or name of the feature
+#   outlet:  publication, broadcaster or organisation
+#   date:    when it ran, e.g. "2023" or "Mar 2023"
+#   type:    e.g. TV, Article, Award, Event
+#   url:     link to the feature (leave blank if none)
+#   summary: one line on what it covered
+
+- title: "SUTD drone start-up acquired by Australian-listed Nanoveu"
+  outlet: "SUTD Media Release"
+  date: "May 2026"
+  type: "Press release"
+  url: "https://www.sutd.edu.sg/media-releases-listing/sutd-drone-start-up-acquired-by-australian-listed-nanoveu"
+  summary: "Acquisition of Spinoff Robotics, which I co-founded, by Nanoveu Limited."
+
+- title: "Local drone firms are competing through innovation"
+  outlet: "Lianhe Zaobao (via SUTD)"
+  date: "Mar 2026"
+  type: "Article"
+  url: "https://www.sutd.edu.sg/news-listing/understanding-the-big-picture-instead-of-fighting-for-market-share-in-a-crowded-space-local-drone-firms-are-competing-through-innovation/"
+  summary: "Spinoff Robotics and its commercialised ALICE cleaning and METRON inspection drones."
+
+- title: "National Robotics Programme launches RoboNexus to help Singapore startups"
+  outlet: "The Robot Report"
+  date: "Mar 2025"
+  type: "Article"
+  url: "https://www.therobotreport.com/national-robotics-programme-launches-robonexus-to-help-singapore-startups/"
+  summary: "Spinoff Robotics' tethered drones for high-altitude industrial cleaning and inspection, featured at the NRP RoboNexus launch."
+
+- title: "Drones clean the Supertrees, water and fertilise plants at Gardens by the Bay"
+  outlet: "The Straits Times"
+  date: "Apr 2024"
+  type: "Article"
+  url: "https://sutd.edu.sg/About/happenings/News/2024/4/Drones-clean-the-Supertrees,-water-and-fertilise-p"
+  summary: "SUTD drones that clean and maintain the Supertrees at Gardens by the Bay."
+
+- title: "Robots assemble! Meet Singapore's robotic workforce"
+  outlet: "The Straits Times"
+  date: "Feb 2023"
+  type: "Article"
+  url: "https://asianews.network/?p=84630"
+  summary: "The SUTD and Spinoff Robotics drone that hoses down the Supertrees."
+
+- title: "BLASTER: Better Localized Autonomous Scouring and Tethered Ejecting Rotorcraft"
+  outlet: "Singapore Good Design Award (SG Mark)"
+  date: "2022"
+  type: "Award"
+  url: "https://sgmark.org/?p=4374"
+  summary: "Product category award for the BLASTER tethered water-jetting aerial robot."
+
+- title: "Pushing Technological Frontiers"
+  outlet: "CNA"
+  date: ""
+  type: "TV"
+  url: "https://sutdapac-my.sharepoint.com/:v:/g/personal/shawndy_lee_sutd_edu_sg/IQDNCTqVlguKRrAqf5xp55cqAU4i0tgn-Ht49YK4a5lANwI?e=1Bp6wW"
+  summary: "Feature on aerial robotics research at SUTD."
