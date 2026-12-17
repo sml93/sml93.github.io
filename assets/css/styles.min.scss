@@ -13,3 +13,24 @@
 @import "pulse";
 @import "pagination";
 @import "media";
+
+// Home link in the page header
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+a.home-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-heading);
+  border: none;
+  white-space: nowrap;
+
+  .home-icon svg {
+    width: 1em;
+    height: 1em;
+    margin-right: 0.15em;
+  }
+}
